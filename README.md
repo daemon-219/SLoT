@@ -4,6 +4,8 @@
 
 Official implementation of **SLoT** (Stream of Latent Thoughts), a latent reasoning framework for streaming video understanding. SLoT shifts intermediate reasoning from explicit language tokens to continuous hidden states.
 
+![Streaming demo: CoT vs latent reasoning](assets/demo_compare.gif)
+
 **Key features:**
 - **Streaming Latent Reasoning:** Performs *K* recurrent latent reasoning steps per video chunk in continuous space, without token-level decoding.
 - **Chunk-Parallel Training:** Reduces multi-chunk training from $\mathcal{O}(NK)$ serial forward passes to $K+2$ steps via a streaming attention mask.
@@ -149,16 +151,9 @@ python scripts/demo_latent.py \
   --video_path /path/to/video.mp4
 ```
 
-![Streaming demo: CoT vs latent reasoning](assets/demo_compare.gif)
-
 ## Project Structure
 
 ```
-assets/
-├── compare.png                              # CoT vs latent reasoning comparison
-├── SLoT.png                                 # Inference/training overview
-├── demo_compare.gif                         # Inline streaming demo
-└── demo_compare.mp4                         # Recorded streaming demo (MP4)
 latentstream/
 ├── train.py                                 # Entry point (torchrun)
 ├── model/
