@@ -149,7 +149,7 @@ python scripts/demo_latent.py \
   --video_path /path/to/video.mp4
 ```
 
-A recorded streaming demo is available at [`assets/demo_compare.mp4`](assets/demo_compare.mp4).
+![Streaming demo: CoT vs latent reasoning](assets/demo_compare.gif)
 
 ## Project Structure
 
@@ -157,7 +157,8 @@ A recorded streaming demo is available at [`assets/demo_compare.mp4`](assets/dem
 assets/
 ├── compare.png                              # CoT vs latent reasoning comparison
 ├── SLoT.png                                 # Inference/training overview
-└── demo_compare.mp4                         # Recorded streaming demo
+├── demo_compare.gif                         # Inline streaming demo
+└── demo_compare.mp4                         # Recorded streaming demo (MP4)
 latentstream/
 ├── train.py                                 # Entry point (torchrun)
 ├── model/
@@ -204,7 +205,7 @@ scripts/
 ```
 
 ## License
-SLoT is released under the Apache License 2.0.
+SLoT is released under the [Apache License 2.0](LICENSE).
 
 ## Acknowledgement
 
